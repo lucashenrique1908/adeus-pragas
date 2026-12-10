@@ -10,7 +10,7 @@ Foi criada uma base localizada com Next.js App Router, Home em português/inglê
 
 | Tarefa    | Estado    | Evidência / limitação                                                                                                                                      |
 | --------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ADEUS-001 | PARTIAL   | Diretório, ficheiros, branch e Git verificados; Node v24.11.0, npm 11.17.0, Git 2.55.0; `gh` e remote ausentes; sem commits.                               |
+| ADEUS-001 | PARTIAL   | Diretório, ficheiros, branches e Git verificados; Node v24.11.0, npm 11.17.0, Git 2.55.0; `gh` e remote ausentes.                                      |
 | ADEUS-002 | PARTIAL   | Home, rotas públicas e algumas páginas auditadas; sem CSS/JS bruto, capturas responsivas nem acesso completo ao site.                                      |
 | ADEUS-003 | PARTIAL   | Menu, serviços, pragas, blog/artigo, FAQ, contacto, Quem Somos, privacidade e livro externo mapeados; sitemap e conteúdo integral do blog não auditados.   |
 | ADEUS-004 | BLOCKED   | Nenhum asset original local; direitos de redistribuição dos assets públicos não confirmados.                                                               |
@@ -18,7 +18,7 @@ Foi criada uma base localizada com Next.js App Router, Home em português/inglê
 | ADEUS-006 | PARTIAL   | Estrutura de src, conteúdo, componentes, i18n, estilos e docs criada; integrações/testes não abrangentes.                                                  |
 | ADEUS-007 | PARTIAL   | Tokens aproximados; fonte, medidas, cores e breakpoints originais não foram inspecionados.                                                                 |
 | ADEUS-008 | PARTIAL   | next-intl pt-PT/en, proxy de negociação e prefixo `/en`; páginas de ambos idiomas passam no E2E, mas deteção por Accept-Language carece de teste dedicado. |
-| ADEUS-009 | PARTIAL   | Branch preexistente `feature/sprint-0-foundation`; sem remote, commits, GitHub CLI ou publicação.                                                          |
+| ADEUS-009 | PARTIAL   | Commits separados de Sprint 0/1/2 integrados localmente em `develop`; `main` e `feature/sprint-3-pests` locais; sem remote, GitHub CLI ou publicação.        |
 | ADEUS-010 | PARTIAL   | Workflow GitHub Actions para lint, format, typecheck, unit, coverage, build e E2E criado; ainda não executado num runner GitHub.                           |
 | ADEUS-011 | COMPLETED | README, arquitetura, referências, inventário, URL map, roadmap e relatórios criados; limitações registadas.                                                |
 | ADEUS-012 | PARTIAL   | Validações locais passaram; auditoria visual/assets e requisitos de responsividade permanecem incompletos.                                                 |
@@ -72,7 +72,7 @@ Versões após a atualização de segurança: Next.js 16.5.1, React 19.3.0, Type
 
 ## Git
 
-Repositório Git local na branch preexistente `feature/sprint-0-foundation`, sem commits nem remote. A pasta já continha ficheiros não rastreados antes do trabalho; commits não foram criados para evitar incorporar estado de origem não confirmado. `gh` não estava disponível. Não há PRs ou publicação.
+Commits locais: `b720b53` (`chore(project): initialize Next.js foundation`), `8637ffd` (`feat(home): build localized homepage`) e `eba0e86` (`feat(services): add verified routes and reusable service page`), com merges de Sprint 1 e 2 em `develop`. Branches locais: `feature/sprint-0-foundation`, `feature/sprint-1-home`, `feature/sprint-2-services`, `feature/sprint-3-pests`, `develop` e `main`. Não há remote configurado; `gh` não estava disponível. Não houve PR nem publicação.
 
 ## Comparação visual e páginas
 
@@ -94,6 +94,6 @@ Build compatível com deploy Next.js/Vercel, sem URL de demonstração. O metada
 
 1. Obter assets originais e confirmação de direitos para inclusão no repositório público; recolher capturas originais e terminar auditoria de páginas bloqueadas.
 2. Completar conteúdo real e comparação visual de Home/serviços antes de declarar as Sprints 1/2 concluídas.
-3. Rever o estado Git e criar commits/branches separados; configurar remote apenas com autenticação autorizada.
+3. Obter confirmação de direitos e materiais visuais; configurar remote apenas com autenticação autorizada.
 4. Executar o workflow no GitHub depois da configuração de remote.
 5. Manter deploy de demonstração não indexado e separado do domínio original; não publicar até existir hosting autorizado.
