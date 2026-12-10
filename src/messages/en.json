@@ -1,0 +1,118 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "pests": "Pests",
+    "blog": "Blog",
+    "about": "About Us",
+    "contact": "Contact",
+    "quote": "Request a quote"
+  },
+  "home": {
+    "eyebrow": "+ 5 years of experience",
+    "title": "Protect your home and business. Say goodbye to pests",
+    "intro": "Pests can appear at any time, but we are here to help. Keep your home or business safe with a fast, effective and reliable service.",
+    "contact": "Contact us",
+    "processLabel": "Our process",
+    "processTitle": "From Diagnosis to Solution",
+    "steps": [
+      "On-site Assessment",
+      "Tailored Treatment",
+      "Follow-up and Prevention"
+    ],
+    "stepDescriptions": [
+      "We inspect the space to understand the pest, the scale of the problem and the main infestation points.",
+      "We apply safe and effective solutions using modern methods to eliminate pests and help prevent their return.",
+      "We provide recommendations to keep your space protected and follow up when needed."
+    ],
+    "pestsLabel": "Get to know",
+    "pestsTitle": "Types of Pests",
+    "servicesLabel": "Our services",
+    "servicesTitle": "Our main services",
+    "servicesIntro": "Effective solutions to eliminate and prevent pest infestations.",
+    "testimonialsLabel": "Testimonials",
+    "testimonialsTitle": "Recent customer feedback",
+    "blogLabel": "Our Blog",
+    "blogTitle": "Latest news and updates",
+    "contactLabel": "Contact us",
+    "contactTitle": "We protect your space and your peace of mind",
+    "contactIntro": "Having pest problems? Our team is ready to help with solutions for your home or business. Get in touch to request a quote.",
+    "formTitle": "Send us a message",
+    "formUnavailable": "This form is for display only. Information entered will not be sent or stored.",
+    "newsletter": "Sign up for our newsletter!",
+    "newsletterUnavailable": "Sign-up is not available yet. The email entered will not be sent or stored.",
+    "more": "More details",
+    "blogArticle": "How rats spread disease: risks and prevention",
+    "blogDate": "Jan 9, 2025",
+    "blogCategory": "News",
+    "pestDescriptions": [
+      "Fast and resilient, they can spread disease and contaminate food.",
+      "Clever and agile, they cause damage and spread disease.",
+      "Quiet but destructive, they damage wood without being noticed.",
+      "They hide in mattresses and furniture and feed on human blood.",
+      "Small but persistent, they can contaminate food and invade spaces.",
+      "They live in damp places and feed on paper and fabric."
+    ],
+    "testimonialNames": [
+      "Filipa Tavares",
+      "Rui Pedras",
+      "Catarina Santos",
+      "João Justino"
+    ],
+    "testimonialQuotes": [
+      "We had termites damaging our furniture. Adeus Pragas was efficient and careful with our space. The technician explained everything in detail and ensured an effective treatment. Five-star service!",
+      "The service was impeccable and the team very professional. They dealt with the ant infestation at my home. It took a few days to see the full results, but everything was resolved and I am satisfied!",
+      "Excellent service! We had a rat problem in our garage and Adeus Pragas handled it effectively. They explained the process and used safe methods, which mattered because of our children. Very attentive team!",
+      "I had a serious cockroach problem in my kitchen and had tried everything. The Adeus Pragas team was professional, arrived on time and solved it quickly. I have not seen any for three months. I recommend them!"
+    ],
+    "serviceSummaries": [
+      "Eliminate cockroaches safely and effectively.",
+      "Get rid of rodents for good.",
+      "Deal with bed bugs professionally.",
+      "Protect your home from termite damage.",
+      "Keep your home or business free of ants.",
+      "Eliminate this silent pest from furniture and documents.",
+      "Eliminate viruses, bacteria and fungi from your environment."
+    ],
+    "testimonialTranslation": "Translated from Portuguese"
+  },
+  "services": {
+    "methods": "Treatment methods",
+    "faq": "Frequently asked questions",
+    "help": "How we can help",
+    "helpIntro": "If you need help, please get in touch.",
+    "phone": "Phone",
+    "email": "Email",
+    "related": "Other services",
+    "unverified": "The detailed content on this page is being verified against the original source.",
+    "home": "Home",
+    "all": "Services"
+  },
+  "footer": {
+    "company": "We specialise in professional urban pest control in Lisbon and the surrounding areas.",
+    "useful": "Useful links",
+    "complaints": "Complaints Book",
+    "privacy": "Privacy Policy",
+    "hours": "09:00 – 18:00",
+    "copyright": "AdeusPragas",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "nif": "Tax ID (optional)",
+    "service": "Service type",
+    "request": "Request type",
+    "new": "New service",
+    "existing": "Existing service follow-up",
+    "message": "Your message (optional)",
+    "privacy": "Please read our Privacy Policy.",
+    "submit": "Send message",
+    "required": "Required field",
+    "invalidEmail": "Enter a valid email address.",
+    "select": "Choose an option",
+    "other": "Other"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "navigation": {
+    "home": "Início",
+    "services": "Serviços",
+    "pests": "Pragas",
+    "blog": "Blog",
+    "about": "Quem Somos",
+    "contact": "Contactos",
+    "quote": "Peça um orçamento"
+  },
+  "home": {
+    "eyebrow": "+ 5 anos de experiência",
+    "title": "Proteja Sua Casa e seu Negócio, dê adeus às Pragas",
+    "intro": "As pragas não escolhem hora nem lugar, mas nós tratamos do assunto! Mantenha a sua casa ou negócio seguro com um serviço rápido, eficaz e de confiança.",
+    "contact": "Contacte-nos",
+    "processLabel": "Processo de trabalho",
+    "processTitle": "Do Diagnóstico à Solução",
+    "steps": [
+      "Avaliação no Local",
+      "Tratamento à Medida",
+      "Acompanhamento e Prevenção"
+    ],
+    "stepDescriptions": [
+      "Fazemos uma inspeção ao espaço para perceber o tipo de praga, a dimensão do problema e os focos principais da infestação.",
+      "Aplicamos soluções seguras e eficazes, com métodos modernos e dentro das normas, para acabar com as pragas e evitar que voltem.",
+      "Damos-lhe recomendações para manter o espaço protegido e, se necessário, fazemos um acompanhamento."
+    ],
+    "pestsLabel": "Conheça os",
+    "pestsTitle": "Tipos de Pragas",
+    "servicesLabel": "Os nossos serviços",
+    "servicesTitle": "Aqui são nossos principais serviços",
+    "servicesIntro": "Soluções eficazes para eliminar e prevenir infestações de pragas.",
+    "testimonialsLabel": "Testemunhos",
+    "testimonialsTitle": "Feedback recente de clientes",
+    "blogLabel": "O nosso Blog",
+    "blogTitle": "As últimas notícias e atualizações",
+    "contactLabel": "Contacte-nos",
+    "contactTitle": "Protegemos o seu espaço, garantimos a sua tranquilidade",
+    "contactIntro": "Tem problemas com pragas? A nossa equipa está pronta para oferecer soluções para a sua casa ou negócio. Fale connosco para pedir um orçamento.",
+    "formTitle": "Envie-nos uma mensagem",
+    "formUnavailable": "O formulário é apenas visual. As informações introduzidas não serão enviadas nem guardadas.",
+    "newsletter": "Inscreva-se na nossa newsletter!",
+    "newsletterUnavailable": "A inscrição ainda não está disponível. O endereço introduzido não será enviado nem guardado.",
+    "more": "Ver mais detalhes",
+    "blogArticle": "Como os ratos transmitem doenças: perigos e prevenção",
+    "blogDate": "9 jan. 2025",
+    "blogCategory": "Notícias",
+    "pestDescriptions": [
+      "Rápidas e resistentes, podem transmitir doenças e contaminar alimentos.",
+      "Inteligentes e ágeis, causam danos e transmitem doenças.",
+      "Silenciosas, mas destrutivas, danificam madeira sem serem detetadas.",
+      "Escondem-se em colchões e móveis e alimentam-se de sangue humano.",
+      "Pequenas, mas persistentes, podem contaminar alimentos e invadir espaços.",
+      "Vivem em locais húmidos e alimentam-se de papel e tecidos."
+    ],
+    "testimonialNames": [
+      "Filipa Tavares",
+      "Rui Pedras",
+      "Catarina Santos",
+      "João Justino"
+    ],
+    "testimonialQuotes": [
+      "Tínhamos uma praga de térmitas que estava a danificar os móveis. A Adeus Pragas foi muito eficiente e cuidadosa com o nosso espaço. O técnico explicou tudo ao pormenor e garantiu um tratamento eficaz. Serviço 5 estrelas!",
+      "O atendimento foi impecável e a equipa muito profissional. Resolveram a infestação de formigas em minha casa, mas demorou alguns dias para vermos os resultados completos. No fim, tudo ficou resolvido e estou satisfeito!",
+      "Excelente serviço! Tínhamos um problema com ratos na nossa garagem e a adeus pragas tratou de tudo de forma eficaz. Explicaram-nos todo o processo e usaram métodos seguros, o que era a nossa maior preocupação por causa das crianças. Equipa muito atenciosa!",
+      "Tive um problema sério com baratas na minha cozinha e já tinha tentado de tudo. A equipa da Adeus Pragas foi super profissional, chegou a horas e resolveu o problema rapidamente. Já passaram três meses e não vi mais nenhuma! Recomendo sem hesitar!"
+    ],
+    "serviceSummaries": [
+      "Elimine baratas de forma segura e eficaz.",
+      "Livre-se dos roedores de forma definitiva.",
+      "Acabe com os percevejos de forma profissional.",
+      "Proteja a sua casa contra os danos das térmitas.",
+      "Mantenha a sua casa ou empresa livre de formigas.",
+      "Acabe com esta praga silenciosa nos seus móveis e documentos.",
+      "Elimine vírus, bactérias e fungos do seu ambiente."
+    ],
+    "testimonialTranslation": "Tradução do testemunho original em português."
+  },
+  "services": {
+    "methods": "Métodos de tratamento",
+    "faq": "Perguntas frequentes",
+    "help": "Como podemos ajudar",
+    "helpIntro": "Se precisar de ajuda, não hesite em contactar-nos.",
+    "phone": "Telefone",
+    "email": "E-mail",
+    "related": "Outros serviços",
+    "unverified": "O conteúdo detalhado desta página está a ser confirmado com a fonte original.",
+    "home": "Início",
+    "all": "Serviços"
+  },
+  "footer": {
+    "company": "Somos uma empresa especializada no controlo profissional de pragas urbanas, com atuação em Lisboa e arredores.",
+    "useful": "Links úteis",
+    "complaints": "Livro de Reclamações",
+    "privacy": "Política de Privacidade",
+    "hours": "09:00 – 18:00",
+    "copyright": "AdeusPragas",
+    "services": "Serviços",
+    "contact": "Contactos"
+  },
+  "form": {
+    "name": "Nome completo",
+    "email": "E-mail",
+    "phone": "Telemóvel",
+    "nif": "NIF (opcional)",
+    "service": "Tipo de serviço",
+    "request": "Tipo de pedido",
+    "new": "Novo serviço",
+    "existing": "Acompanhamento de serviço existente",
+    "message": "A sua mensagem (opcional)",
+    "privacy": "Consulte a nossa Política de Privacidade.",
+    "submit": "Enviar mensagem",
+    "required": "Campo obrigatório",
+    "invalidEmail": "Introduza um endereço de e-mail válido.",
+    "select": "Selecione uma opção",
+    "other": "Outros"
+  }
+}
