@@ -38,7 +38,7 @@
     "contactTitle": "Protegemos o seu espaço, garantimos a sua tranquilidade",
     "contactIntro": "Tem problemas com pragas? A nossa equipa está pronta para oferecer soluções para a sua casa ou negócio. Fale connosco para pedir um orçamento.",
     "formTitle": "Envie-nos uma mensagem",
-    "formUnavailable": "O formulário é apenas visual. As informações introduzidas não serão enviadas nem guardadas.",
+    "formUnavailable": "Demonstração local. Utilize dados fictícios. Os dados não são enviados nem guardados.",
     "newsletter": "Inscreva-se na nossa newsletter!",
     "newsletterUnavailable": "A inscrição ainda não está disponível. O endereço introduzido não será enviado nem guardado.",
     "more": "Ver mais detalhes",
@@ -74,7 +74,8 @@
       "Acabe com esta praga silenciosa nos seus móveis e documentos.",
       "Elimine vírus, bactérias e fungos do seu ambiente."
     ],
-    "testimonialTranslation": "Tradução do testemunho original em português."
+    "testimonialTranslation": "Tradução do testemunho original em português.",
+    "quote": "Peça um Orçamento"
   },
   "services": {
     "methods": "Métodos de tratamento",
@@ -86,7 +87,9 @@
     "related": "Outros serviços",
     "unverified": "O conteúdo detalhado desta página está a ser confirmado com a fonte original.",
     "home": "Início",
-    "all": "Serviços"
+    "all": "Serviços",
+    "quote": "Peça um Orçamento",
+    "breadcrumb": "Percurso da página"
   },
   "footer": {
     "company": "Somos uma empresa especializada no controlo profissional de pragas urbanas, com atuação em Lisboa e arredores.",
@@ -113,6 +116,13 @@
     "required": "Campo obrigatório",
     "invalidEmail": "Introduza um endereço de e-mail válido.",
     "select": "Selecione uma opção",
-    "other": "Outros"
+    "other": "Outros",
+    "invalidPhone": "Introduza um número de telefone válido.",
+    "invalidNif": "Introduza um NIF português válido.",
+    "tooLong": "O valor é demasiado longo.",
+    "consentRequired": "Assinale o consentimento para validar este exemplo.",
+    "consent": "Aceito receber a newsletter (demonstração).",
+    "validate": "Validar localmente",
+    "validPreview": "Os campos são válidos. Nenhum dado foi enviado ou guardado."
   }
 }

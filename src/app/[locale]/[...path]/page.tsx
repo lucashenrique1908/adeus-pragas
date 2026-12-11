@@ -34,8 +34,27 @@ export default async function FuturePage({
   params: Promise<{ locale: string; path: string[] }>;
 }) {
   const { locale, path } = await params;
-  const last = path[path.length - 1];
-  const page = pages[last];
+  const route = path.join("/");
+  const last = path.at(-1) ?? "";
+  const isPest = [
+    "baratas",
+    "formigas",
+    "peixinho-prata",
+    "persevejos-de-cama",
+    "ratos",
+    "termitas",
+  ].includes(last);
+  const key = isPest
+    ? route === `portfolios/${last}`
+      ? last
+      : ""
+    : path.length === 1
+      ? last
+      : "";
+  const page =
+    Object.hasOwn(pages, key) && key !== "percevejos-de-cama"
+      ? pages[key]
+      : undefined;
   if (!page) notFound();
   setRequestLocale(locale);
   const serviceText = await getTranslations("services");

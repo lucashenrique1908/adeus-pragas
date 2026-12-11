@@ -1,29 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const DEFAULT_LOCALE = "pt-PT";
-const ENGLISH_LOCALE = "en";
-
-function getPreferredLocale(request: NextRequest) {
-  const savedLocale = request.cookies.get("NEXT_LOCALE")?.value;
-  if (savedLocale === ENGLISH_LOCALE || savedLocale === DEFAULT_LOCALE) {
-    return savedLocale;
-  }
-
-  const acceptedLanguages = (request.headers.get("accept-language") ?? "")
-    .split(",")
-    .map((item) => {
-      const [tag, quality] = item.trim().split(";q=");
-      return { tag: tag.toLowerCase(), quality: Number(quality ?? 1) };
-    })
-    .sort((a, b) => b.quality - a.quality);
-
-  for (const { tag } of acceptedLanguages) {
-    if (tag === "*" || tag.startsWith("pt")) return DEFAULT_LOCALE;
-    if (tag.startsWith("en")) return ENGLISH_LOCALE;
-  }
-
-  return DEFAULT_LOCALE;
-}
+import { preferredLocale } from "./i18n/preferred-locale";
 
 export default function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -33,18 +10,34 @@ export default function proxy(request: NextRequest) {
   }
 
   if (pathname === "/pt-PT" || pathname.startsWith("/pt-PT/")) {
-    return NextResponse.next();
+    const response = NextResponse.next();
+    if (request.headers.get("sec-fetch-mode") === "navigate") {
+      response.cookies.set("NEXT_LOCALE", "pt-PT", {
+        path: "/",
+        sameSite: "lax",
+      });
+    }
+    return response;
   }
 
-  if (getPreferredLocale(request) === ENGLISH_LOCALE) {
+  if (
+    preferredLocale(
+      request.headers.get("accept-language") ?? "",
+      request.cookies.get("NEXT_LOCALE")?.value,
+    ) === "en"
+  ) {
     const url = request.nextUrl.clone();
     url.pathname = `/en${pathname === "/" ? "" : pathname}`;
-    return NextResponse.redirect(url);
+    const response = NextResponse.redirect(url);
+    response.headers.append("Vary", "Accept-Language, Cookie");
+    return response;
   }
 
   const url = request.nextUrl.clone();
-  url.pathname = `/${DEFAULT_LOCALE}${pathname}`;
-  return NextResponse.rewrite(url);
+  url.pathname = `/pt-PT${pathname}`;
+  const response = NextResponse.rewrite(url);
+  response.headers.append("Vary", "Accept-Language, Cookie");
+  return response;
 }
 
 export const config = {
