@@ -17,6 +17,11 @@ test("each confirmed service URL renders its service heading", async ({
     await page.goto(`/service/${slug}`);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   }
+  await page.goto("/service/desbaratizacao");
+  const faq = page.getByText("Por onde entram as baratas?", { exact: true });
+  await faq.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByText(/Podem entrar por ralos/)).toBeVisible();
 });
 
 test("unimplemented pest pages are identified instead of simulated", async ({

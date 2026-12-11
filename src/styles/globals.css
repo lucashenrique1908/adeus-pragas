@@ -24,7 +24,7 @@ body {
   margin: 0;
   color: var(--ap-ink);
   background: var(--ap-paper);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--ap-font);
   font-size: 15px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -50,7 +50,7 @@ summary:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #ff8a53;
+  outline: 3px solid var(--ap-focus);
   outline-offset: 3px;
 }
 .site-header {
@@ -62,7 +62,7 @@ textarea:focus-visible {
   gap: 26px;
   background: #fff;
   position: relative;
-  z-index: 10;
+  z-index: var(--ap-header-layer);
   border-bottom: 1px solid #f4f4f4;
 }
 .wordmark {
@@ -336,8 +336,7 @@ textarea:focus-visible {
 .section-wrap {
   max-width: var(--ap-content);
   margin: auto;
-  padding-left: 28px;
-  padding-right: 28px;
+  padding-inline: var(--ap-section-gutter);
 }
 .section-heading {
   margin-bottom: 38px;
@@ -517,7 +516,7 @@ textarea:focus-visible {
 }
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
 .service-card {
@@ -532,6 +531,7 @@ textarea:focus-visible {
 }
 .service-card-image {
   min-height: 190px;
+  width: 100%;
 }
 .service-card-copy {
   padding: 17px 17px 20px;
@@ -654,7 +654,7 @@ textarea:focus-visible {
 .contact-form {
   background: #fff;
   padding: 32px 34px;
-  box-shadow: 0 8px 30px #00000008;
+  box-shadow: var(--ap-shadow);
 }
 .contact-form h3 {
   font-size: 20px;
@@ -711,7 +711,7 @@ textarea:focus-visible {
   margin-top: 16px;
 }
 .site-footer {
-  background: linear-gradient(115deg, #171717, #222);
+  background: var(--ap-footer-gradient);
   color: #fff;
   padding: 0 max(calc((100vw - var(--ap-content)) / 2), 5.2vw);
 }
@@ -943,7 +943,7 @@ textarea:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
   .service-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .testimonial-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1117,7 +1117,7 @@ textarea:focus-visible {
     margin-top: 12px;
   }
   .service-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .service-card-image {
@@ -1140,10 +1140,10 @@ textarea:focus-visible {
     min-height: 0;
   }
   .blog-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .blog-image {
-    min-height: 210px;
+    min-height: 0;
   }
   .blog-copy {
     padding: 25px;
@@ -1276,5 +1276,260 @@ textarea:focus-visible {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@theme inline {
+  --color-brand: var(--ap-orange);
+  --color-brand-ink: var(--ap-ink);
+  --font-sans: var(--ap-font);
+}
+
+:root {
+  --ap-font: Arial, Helvetica, sans-serif;
+  --ap-accent-text: #ab3908;
+  --ap-action: #a93608;
+  --ap-focus: #ab3908;
+  --ap-field: #808080;
+  --ap-placeholder: #e3e4e6;
+  --ap-shadow: 0 8px 30px #00000012;
+  --ap-footer-gradient: linear-gradient(115deg, #171717, #222);
+  --ap-header-layer: 10;
+  --ap-section-gutter: 28px;
+}
+
+.site-image {
+  display: block;
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.site-image-pending {
+  background-color: var(--ap-placeholder);
+  color: var(--ap-ink);
+}
+
+.site-image small {
+  position: absolute;
+  inset: auto 4px 4px;
+  font-size: 9px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.brand-image {
+  width: clamp(88px, 13vw, 160px);
+}
+
+.hero-background,
+.section-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-background.site-image-pending,
+.section-background.site-image-pending,
+.newsletter-image.site-image-pending,
+.process-connector.site-image-pending {
+  background-color: transparent;
+}
+
+.hero:has(.hero-background img) {
+  background: transparent;
+}
+
+.hero-art {
+  background: transparent;
+}
+
+.hero-worker {
+  position: absolute;
+  inset: 6% 6% 0;
+}
+
+.hero-badge {
+  position: absolute;
+  width: clamp(52px, 12vw, 150px);
+  right: 7%;
+  bottom: 9%;
+  border-radius: 50%;
+}
+
+.process-connector {
+  position: absolute;
+  left: 87%;
+  width: 70px;
+  top: 26px;
+}
+
+.pest-icon,
+.testimonial-image,
+.contact-icon {
+  width: 32px;
+  border-radius: 50%;
+}
+
+.testimonial-image {
+  width: 54px;
+}
+
+.contact-icon {
+  width: 20px;
+  flex: 0 0 20px;
+}
+
+.contact-details > * {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  overflow-wrap: anywhere;
+}
+
+.contact-section,
+.newsletter,
+.site-footer,
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.contact-section:has(.section-background img),
+.site-footer:has(.section-background img) {
+  background: transparent;
+}
+
+.newsletter-image {
+  position: absolute;
+  z-index: -1;
+  width: min(30%, 160px);
+  right: 0;
+  bottom: 0;
+}
+
+.service-body-image {
+  margin-block: 18px 24px;
+}
+
+.service-form-wrap {
+  padding-bottom: 48px;
+}
+
+.service-main-copy ul {
+  padding-inline-start: 1.4em;
+  list-style: disc;
+}
+
+.service-faq {
+  border-bottom: 1px solid var(--ap-line);
+  padding-block: 10px;
+}
+
+.service-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.service-faq p {
+  margin-block: 6px 0;
+}
+
+.blog-summary {
+  margin-bottom: 16px;
+  color: var(--ap-muted);
+}
+
+.service-banner > *,
+.service-content > *,
+.form-grid > *,
+.footer-grid > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.service-banner h1 {
+  overflow-wrap: anywhere;
+}
+
+.site-header a[aria-current="page"],
+.site-header details:has(a[aria-current="page"]) > summary {
+  color: var(--ap-accent-text);
+}
+
+.site-header .dropdown-panel a[aria-current="page"],
+.site-header .mobile-nav a[aria-current="page"],
+.site-header .mobile-nav details:has(a[aria-current="page"]) > summary {
+  color: #ff9a6b;
+}
+
+.form-notice {
+  margin-block: 0 12px;
+}
+
+.form-notice:empty,
+.newsletter-ui small:empty {
+  display: none;
+}
+
+.form-notice[role="status"] {
+  margin-block: 12px 0;
+}
+
+.field-error {
+  color: #922a13;
+}
+
+.form-grid :is(input, select, textarea) {
+  border-color: var(--ap-field);
+}
+
+.form-grid [aria-invalid="true"],
+.newsletter-ui [aria-invalid="true"] {
+  outline: 2px solid #922a13;
+  outline-offset: -2px;
+}
+
+.contact-form label {
+  align-content: start;
+}
+
+.newsletter-ui .newsletter-consent {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.newsletter-ui .newsletter-consent input {
+  width: 16px;
+  height: 16px;
+  appearance: auto;
+}
+
+.newsletter {
+  background: var(--ap-action);
+}
+
+.button-orange {
+  background: var(--ap-action);
+}
+
+@media (max-width: 760px) {
+  .process-connector {
+    display: none;
+  }
+
+  .hero-background img {
+    opacity: 0.45;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-copy {
+    overflow-wrap: anywhere;
+  }
+  .pest-card-copy {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 }

@@ -38,7 +38,7 @@
     "contactTitle": "We protect your space and your peace of mind",
     "contactIntro": "Having pest problems? Our team is ready to help with solutions for your home or business. Get in touch to request a quote.",
     "formTitle": "Send us a message",
-    "formUnavailable": "This form is for display only. Information entered will not be sent or stored.",
+    "formUnavailable": "Local preview. Use fictional data. Nothing is sent or saved.",
     "newsletter": "Sign up for our newsletter!",
     "newsletterUnavailable": "Sign-up is not available yet. The email entered will not be sent or stored.",
     "more": "More details",
@@ -74,7 +74,9 @@
       "Eliminate this silent pest from furniture and documents.",
       "Eliminate viruses, bacteria and fungi from your environment."
     ],
-    "testimonialTranslation": "Translated from Portuguese"
+    "testimonialTranslation": "Translated from Portuguese",
+    "quote": "Request a quote",
+    "blogSummary": "The article covers risks associated with rodents, signs of infestation and preventive measures for homes and workplaces."
   },
   "services": {
     "methods": "Treatment methods",
@@ -86,7 +88,9 @@
     "related": "Other services",
     "unverified": "The detailed content on this page is being verified against the original source.",
     "home": "Home",
-    "all": "Services"
+    "all": "Services",
+    "quote": "Request a quote",
+    "breadcrumb": "Breadcrumb"
   },
   "footer": {
     "company": "We specialise in professional urban pest control in Lisbon and the surrounding areas.",
@@ -113,6 +117,13 @@
     "required": "Required field",
     "invalidEmail": "Enter a valid email address.",
     "select": "Choose an option",
-    "other": "Other"
+    "other": "Other",
+    "invalidPhone": "Enter a valid telephone number.",
+    "invalidNif": "Enter a valid Portuguese tax number.",
+    "tooLong": "This value is too long.",
+    "consentRequired": "Tick the consent box to validate this example.",
+    "consent": "I agree to receive the newsletter (preview).",
+    "validate": "Validate locally",
+    "validPreview": "The fields are valid. Nothing was sent or saved."
   }
 }

@@ -9,6 +9,8 @@
 - Não alterar DNS, WordPress ou serviços externos. Não criar custos nem fazer publicação externa sem autorização.
 - Funcionalidades futuras devem permanecer documentadas como não implementadas.
 
+- Centralizar os recursos visuais em `src/config/assets.ts` e registar o ID no guia de colocação. Usar placeholders locais até receber os ficheiros autorizados.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

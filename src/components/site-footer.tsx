@@ -3,6 +3,9 @@ import { Link } from "@/i18n/navigation";
 import { services } from "@/content/services";
 import { company } from "@/config/company";
 
+import { SiteImage } from "./site-image";
+import { NewsletterForm } from "./preview-forms";
+
 export async function SiteFooter() {
   const t = await getTranslations("footer");
   const n = await getTranslations("navigation");
@@ -10,38 +13,28 @@ export async function SiteFooter() {
   const locale = await getLocale();
   return (
     <footer className="site-footer">
+      <SiteImage
+        id="GLOBAL-FOOTER-BACKGROUND"
+        locale={locale}
+        className="section-background"
+        stretch
+        decorative
+      />
       <section className="newsletter">
+        <SiteImage
+          id="GLOBAL-NEWSLETTER-001"
+          locale={locale}
+          className="newsletter-image"
+          sizes="160px"
+          decorative
+        />
         <div>
           <span className="eyebrow">
             {locale === "en" ? "STAY IN TOUCH" : "MANTENHA-SE A PAR"}
           </span>
           <h2>{h("newsletter")}</h2>
         </div>
-        <div className="newsletter-ui">
-          <label htmlFor="newsletter-email">
-            {locale === "en" ? "Email address" : "O seu e-mail"}
-          </label>
-          <div>
-            <input
-              id="newsletter-email"
-              type="email"
-              disabled
-              placeholder="email@exemplo.pt"
-            />
-            <button
-              type="button"
-              disabled
-              aria-label={
-                locale === "en"
-                  ? "Sign up unavailable"
-                  : "Inscrição indisponível"
-              }
-            >
-              →
-            </button>
-          </div>
-          <small>{h("newsletterUnavailable")}</small>
-        </div>
+        <NewsletterForm />
       </section>
       <div className="footer-grid">
         <div className="footer-brand">
@@ -50,9 +43,13 @@ export async function SiteFooter() {
             href="/"
             aria-label="Adeus Pragas"
           >
-            <span>adeus</span>
-            <b>pragas</b>
-            <i>●</i>
+            <SiteImage
+              id="GLOBAL-002"
+              locale={locale}
+              className="brand-image"
+              sizes="160px"
+              decorative
+            />
           </Link>
           <p>{t("company")}</p>
         </div>
