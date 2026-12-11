@@ -84,6 +84,13 @@ export default async function ServicePage({ params }: Props) {
                     <li key={method}>{method}</li>
                   ))}
                 </ul>
+                <h3>{t("faq")}</h3>
+                {detail.faq.map(({ question, answer }) => (
+                  <details className="service-faq" key={question}>
+                    <summary>{question}</summary>
+                    <p>{answer}</p>
+                  </details>
+                ))}
               </section>
             ) : (
               <p className="unverified-note">{t("unverified")}</p>

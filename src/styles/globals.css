@@ -516,7 +516,7 @@ textarea:focus-visible {
 }
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
 .service-card {
@@ -531,6 +531,7 @@ textarea:focus-visible {
 }
 .service-card-image {
   min-height: 190px;
+  width: 100%;
 }
 .service-card-copy {
   padding: 17px 17px 20px;
@@ -942,7 +943,7 @@ textarea:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
   .service-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .testimonial-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1116,7 +1117,7 @@ textarea:focus-visible {
     margin-top: 12px;
   }
   .service-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
   .service-card-image {
@@ -1139,10 +1140,10 @@ textarea:focus-visible {
     min-height: 0;
   }
   .blog-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .blog-image {
-    min-height: 210px;
+    min-height: 0;
   }
   .blog-copy {
     padding: 25px;
@@ -1420,6 +1421,25 @@ textarea:focus-visible {
   list-style: disc;
 }
 
+.service-faq {
+  border-bottom: 1px solid var(--ap-line);
+  padding-block: 10px;
+}
+
+.service-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.service-faq p {
+  margin-block: 6px 0;
+}
+
+.blog-summary {
+  margin-bottom: 16px;
+  color: var(--ap-muted);
+}
+
 .service-banner > *,
 .service-content > *,
 .form-grid > *,
@@ -1505,15 +1525,6 @@ textarea:focus-visible {
 }
 
 @media (max-width: 760px) {
-  .blog-card {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .blog-copy {
-    padding: 24px;
-  }
-  .blog-image {
-    min-height: 0;
-  }
   .hero-copy {
     overflow-wrap: anywhere;
   }

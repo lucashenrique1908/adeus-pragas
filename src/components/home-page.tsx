@@ -220,6 +220,7 @@ export async function HomePage() {
                 {t("blogCategory")} · {t("blogDate")}
               </small>
               <strong>{t("blogArticle")}</strong>
+              <span className="blog-summary">{t("blogSummary")}</span>
               <span className="text-link">
                 {locale === "en" ? "Read more" : "Ler mais"} ↗
               </span>

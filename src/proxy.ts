@@ -34,7 +34,7 @@ export default function proxy(request: NextRequest) {
   }
 
   const url = request.nextUrl.clone();
-  url.pathname = `/pt-PT${pathname}`;
+  url.pathname = pathname === "/" ? "/pt-PT" : `/pt-PT${pathname}`;
   const response = NextResponse.rewrite(url);
   response.headers.append("Vary", "Accept-Language, Cookie");
   return response;
