@@ -5,3 +5,5 @@
 - PostgreSQL apenas após decisão de infraestrutura e política de retenção.
 - Sem analytics nesta fase.
 - Variáveis indicativas em `.env.example` não contêm credenciais reais e não são consumidas pelo código atual.
+
+A Sprint 2.1 disponibilizou validação de demonstração em memória de campos no browser e mensagens PT/EN. A interface indica o uso de dados fictícios. Inscrição, confirmação, cancelamento e deduplicação continuam por implementar.

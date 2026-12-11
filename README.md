@@ -1,28 +1,42 @@
 # Adeus Pragas
 
-Reconstrução independente do website Adeus Pragas com Next.js App Router, React, TypeScript strict, Tailwind CSS e next-intl.
+Projeto Next.js App Router com TypeScript strict, Tailwind CSS e next-intl. A demonstração inclui a Home e sete serviços em português e inglês. Os formulários validam dados fictícios apenas no browser. As páginas de sprints futuras apresentam um aviso.
 
-## Estado
+## Executar no PowerShell
 
-As rotas da página inicial em português e inglês e os sete modelos de serviço foram preparados. O conteúdo detalhado de páginas cujo original não foi possível auditar, fotografias, logótipo oficial e tipografia original estão pendentes de validação/licença. As páginas de blog, contacto, pragas e institucionais permanecem identificadas como não implementadas. Formulários estão desativados e não enviam nem guardam dados.
-
-## Executar
-
-Requer Node.js compatível com Next.js 16 e npm. Depois de as dependências estarem disponíveis:
-
-```sh
-npm ci
-npm run dev
+```powershell
+npm.cmd ci
+npm.cmd run dev
 ```
+
+Abrir `http://localhost:3000`. Usar `npm.cmd` no PowerShell quando a política do Windows impedir a execução de `npm.ps1`. Noutros shells, usar `npm`.
 
 ## Validação
 
-```sh
-npm run lint
-npm run format:check
-npm run typecheck
-npm test
-npm run build
+```powershell
+npm.cmd run lint
+npm.cmd run format:check
+npm.cmd run typecheck
+npm.cmd run test
+npm.cmd run test:coverage
+npm.cmd run test:e2e -- --workers=1
+npm.cmd run build
+npm.cmd run start
 ```
 
-Os resultados e limitações da validação desta entrega estão em `docs/sprints/sprints-0-2-final-report.md`. O repositório não tem remote configurado; nenhuma publicação externa foi feita.
+O Playwright utiliza Chrome. Instalar o browser de teste, se necessário, com `npx.cmd playwright install chrome`. Para testar o build, executar `npm.cmd run build` e definir `$env:PLAYWRIGHT_PRODUCTION = '1'` antes de correr o Playwright. As capturas locais ficam em `test-results/local/`.
+
+## Assets, conteúdos e traduções
+
+- Adicionar os ficheiros autorizados ao diretório indicado no [guia de colocação](docs/references/asset-placement-guide.md) e atualizar caminho, estado e direitos no catálogo. O guia inclui os passos para substituir o favicon e adicionar fontes.
+- Atualizar o catálogo de serviços em `src/content/services.ts`, o conteúdo específico em `src/content/service-details.ts` e os dados de contacto em `src/config/company.ts`.
+- Adicionar ou rever textos nas mesmas chaves de `src/messages/pt.json` e `src/messages/en.json`. Consultar o [comportamento dos idiomas](docs/architecture/i18n.md).
+
+## Relatórios e publicação
+
+- [Sprint 2.1](docs/sprints/sprint-2-1.md)
+- [Relatório consolidado](docs/sprints/sprints-0-2-consolidated-report.md)
+- [Comparação visual](docs/references/visual-comparison-report.md)
+- [Conteúdo pendente](docs/references/pending-content.md)
+
+A demonstração usa `noindex, nofollow`. Após autorização para o deploy definitivo e confirmação das URLs canónicas, rever `robots` e `metadataBase` no layout de idioma. Os relatórios Markdown podem ser lidos no Windows com `Get-Content "docs/sprints/sprints-0-2-final-report.md" -Raw -Encoding UTF8`.

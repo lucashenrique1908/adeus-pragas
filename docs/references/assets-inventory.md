@@ -9,3 +9,5 @@
 | Capturas de referência                     | Não encontradas na pasta de trabalho                                | Comparação visual pendente                         |
 
 Não descarregar nem versionar os assets públicos do WordPress até confirmação de direitos de distribuição no repositório público.
+
+A Sprint 2.1 substituiu o wordmark provisório por espaços reservados e acrescentou um favicon neutro. O [guia de colocação](asset-placement-guide.md) e o [CSV](pending-assets.csv) são o inventário por ID.

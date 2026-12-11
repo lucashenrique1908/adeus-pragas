@@ -10,7 +10,7 @@ Foi criada uma base localizada com Next.js App Router, Home em português/inglê
 
 | Tarefa    | Estado    | Evidência / limitação                                                                                                                                      |
 | --------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ADEUS-001 | PARTIAL   | Diretório, ficheiros, branches e Git verificados; Node v24.11.0, npm 11.17.0, Git 2.55.0; `gh` e remote ausentes.                                      |
+| ADEUS-001 | PARTIAL   | Diretório, ficheiros, branches e Git verificados; Node v24.11.0, npm 11.17.0, Git 2.55.0; `gh` e remote ausentes.                                          |
 | ADEUS-002 | PARTIAL   | Home, rotas públicas e algumas páginas auditadas; sem CSS/JS bruto, capturas responsivas nem acesso completo ao site.                                      |
 | ADEUS-003 | PARTIAL   | Menu, serviços, pragas, blog/artigo, FAQ, contacto, Quem Somos, privacidade e livro externo mapeados; sitemap e conteúdo integral do blog não auditados.   |
 | ADEUS-004 | BLOCKED   | Nenhum asset original local; direitos de redistribuição dos assets públicos não confirmados.                                                               |
@@ -18,7 +18,7 @@ Foi criada uma base localizada com Next.js App Router, Home em português/inglê
 | ADEUS-006 | PARTIAL   | Estrutura de src, conteúdo, componentes, i18n, estilos e docs criada; integrações/testes não abrangentes.                                                  |
 | ADEUS-007 | PARTIAL   | Tokens aproximados; fonte, medidas, cores e breakpoints originais não foram inspecionados.                                                                 |
 | ADEUS-008 | PARTIAL   | next-intl pt-PT/en, proxy de negociação e prefixo `/en`; páginas de ambos idiomas passam no E2E, mas deteção por Accept-Language carece de teste dedicado. |
-| ADEUS-009 | PARTIAL   | Commits separados de Sprint 0/1/2 integrados localmente em `develop`; `main` e `feature/sprint-3-pests` locais; sem remote, GitHub CLI ou publicação.        |
+| ADEUS-009 | PARTIAL   | Commits separados de Sprint 0/1/2 integrados localmente em `develop`; `main` e `feature/sprint-3-pests` locais; sem remote, GitHub CLI ou publicação.      |
 | ADEUS-010 | PARTIAL   | Workflow GitHub Actions para lint, format, typecheck, unit, coverage, build e E2E criado; ainda não executado num runner GitHub.                           |
 | ADEUS-011 | COMPLETED | README, arquitetura, referências, inventário, URL map, roadmap e relatórios criados; limitações registadas.                                                |
 | ADEUS-012 | PARTIAL   | Validações locais passaram; auditoria visual/assets e requisitos de responsividade permanecem incompletos.                                                 |

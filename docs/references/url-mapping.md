@@ -27,3 +27,5 @@ As URLs abaixo foram confirmadas nos links públicos. Os segmentos e prefixos s�
 | Livro de Reclamações                  | Link externo para `livroreclamacoes.pt` | Link externo mantido                                            |
 
 Não foi criado mapa de redirecionamentos 301. Os caminhos verificados mantêm os mesmos segmentos; a normalização da barra final é um redirecionamento automático do Next.js.
+
+Na Sprint 2.1, os breadcrumbs de serviços apontam para `/#services` no idioma corrente. A rota de conteúdo futuro passou a exigir um caminho reconhecido completo e devolve 404 para caminhos arbitrários terminados em segmentos conhecidos.
